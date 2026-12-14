@@ -12,7 +12,7 @@
   鉴于本 Wiki 内容均是从 GitBook 同步过来，请移步至 GitBook 进行贡献。 
   <br>（在此之前，请优先确认你对 <code>Git</code> 和 <code>GitBook</code> 操作使用等都有一定的熟练度）</br>
   请点击 <a href="https://app.gitbook.com/invite/dIvPxewM4rXg9fJJ9aPw/t42rOtGYy1VZtmvS0AD0">以下链接</a> 接受 GitBook 贡献者邀请。
-  <br>在 GitBook 中，你会被分配到 <code>Editor</code> 的权限，即可以提交 Change Request（等价于 PR）。</br>我们会积极审核你的 Change Request ，你剩下的就是<strong>坐和放寛</strong>，等待我们的回复（回复很慢没错
+  <br>在 GitBook 中，你会被分配到 <code>Editor</code> 的权限，即可以提交 Change Request（等价于 PR）。</br>我们会积极审核你的 Change Request，你剩下的就是<strong>坐和放寛</strong>，等待我们的回复（回复很慢没错
 </details>
 <details open>
   <summary><h3>提交第 (2) 种贡献</h3></summary>
