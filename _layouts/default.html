@@ -41,15 +41,12 @@
     </style>
   </head>
   <body>
-    <!-- 修正：這裡移除了 markdown-body，避免全域樣式衝突 -->
     <div class="container-lg px-3 my-5">
 
-      <!-- Sidebar Logic -->
       <aside class="sidebar">
         <header>
           <h1><a href="{{ "/" | relative_url }}">{{ site.title | default: site.github.repository_name }}</a></h1>
         </header>
-        <!-- 修正：用獨立的 div 包裹，確保側邊欄 Markdown 渲染完全隔離 -->
         <div class="sidebar-links">
           {% capture summary_content %}{% include_relative SUMMARY.md %}{% endcapture %}
           {{ summary_content | markdownify }}
@@ -57,7 +54,6 @@
       </aside>
 
       <!-- Main Content -->
-      <!-- 修正：將 markdown-body 放到這裡，只對主內文進行 GitHub 樣式渲染 -->
       <main class="main-content markdown-body" role="main">
         {{ content }}
 
